@@ -1,5 +1,5 @@
 import { configureStore } from '@reduxjs/toolkit'
-import { CartSlice } from './slices/Cartslice'
+import { CartSlice } from './Slices/Cartslice'
 
 
 export default configureStore({
